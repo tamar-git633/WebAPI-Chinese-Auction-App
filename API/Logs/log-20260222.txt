@@ -1,0 +1,15 @@
+2026-02-22 01:53:22.151 +02:00 [INF] The application is starting...
+2026-02-22 01:53:22.292 +02:00 [INF] User profile is available. Using 'C:\Users\USER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-22 01:53:22.683 +02:00 [INF] Now listening on: https://localhost:7054
+2026-02-22 01:53:22.685 +02:00 [INF] Now listening on: http://localhost:5000
+2026-02-22 01:53:22.836 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-22 01:53:22.840 +02:00 [INF] Hosting environment: Development
+2026-02-22 01:53:22.842 +02:00 [INF] Content root path: D:\project-angular-api\API\API
+2026-02-22 01:53:23.653 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7054/swagger/index.html - null null
+2026-02-22 01:53:24.220 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7054/_vs/browserLink - null null
+2026-02-22 01:53:24.220 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7054/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-22 01:53:24.229 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7054/swagger/index.html - 200 null text/html;charset=utf-8 587.987ms
+2026-02-22 01:53:24.262 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7054/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 42.7148ms
+2026-02-22 01:53:24.369 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7054/_vs/browserLink - 200 null text/javascript; charset=UTF-8 149.8906ms
+2026-02-22 01:53:24.438 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7054/swagger/v1/swagger.json - null null
+2026-02-22 01:53:24.515 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7054/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 78.2801ms
